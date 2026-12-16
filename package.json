@@ -3,7 +3,7 @@
   "private": true,
   "version": "2.0.0",
   "type": "module",
-  "homepage": "https://<GITHUB_USERNAME>.github.io/bhavika-birthday",
+  "homepage": "https://Sharan150.github.io/bhavika-birthday",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
